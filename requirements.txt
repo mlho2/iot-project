@@ -1,0 +1,16 @@
+# BLE and MQTT
+bluepy
+paho-mqtt
+
+# Web dashboard
+Flask
+Flask-SocketIO
+
+# Database
+SQLAlchemy
+
+# HTTP requests
+requests
+
+# Env Variable
+python-dotenv
